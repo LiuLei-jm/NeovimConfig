@@ -1,0 +1,2 @@
+-- 主题
+-- vim.cmd([[colorscheme tokyonight]])
